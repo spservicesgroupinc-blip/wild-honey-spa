@@ -1,0 +1,9 @@
+{
+  "name": "wild-honey-spa",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "node --check spa.js && node build.mjs --check",
+    "build": "node --check spa.js && node build.mjs"
+  }
+}
